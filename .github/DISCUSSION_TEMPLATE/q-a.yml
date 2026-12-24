@@ -1,0 +1,11 @@
+body:
+  - type: markdown
+    attributes:
+      value: Use synthetic examples. Do not include patient records, credentials or private models.
+  - type: textarea
+    id: context
+    attributes:
+      label: Question
+      description: What are you trying to model and what have you tried?
+    validations:
+      required: true
