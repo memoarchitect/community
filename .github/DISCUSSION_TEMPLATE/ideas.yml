@@ -1,0 +1,11 @@
+body:
+  - type: markdown
+    attributes:
+      value: Use synthetic examples. Do not include patient records, credentials or private models.
+  - type: textarea
+    id: context
+    attributes:
+      label: Idea
+      description: Which workflow would improve and how would you measure the improvement?
+    validations:
+      required: true

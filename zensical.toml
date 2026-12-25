@@ -1,0 +1,23 @@
+[project]
+site_name = "MEMO Community"
+site_url = "https://memoarchitect.com/community/"
+repo_url = "https://github.com/memoarchitect/community"
+repo_name = "memoarchitect/community"
+extra_css = ["assets/brand.css"]
+nav = [{"Home" = "index.md"},  {"Documentation" = "https://memoarchitect.com/memo/"}, {"Blog" = "https://memoarchitect.com/blog/"}, {"MEMO" = "https://memoarchitect.com/"}]
+[project.theme]
+logo = "assets/logo.svg"
+favicon = "assets/logo.svg"
+features = ["navigation.tabs", "navigation.footer", "navigation.top", "content.code.copy", "content.code.annotate", "toc.follow"]
+[project.theme.font]
+text = "Nunito"
+code = "JetBrains Mono"
+[[project.theme.palette]]
+scheme = "default"
+toggle.icon = "material/brightness-4"
+toggle.name = "Use dark mode"
+[[project.theme.palette]]
+scheme = "slate"
+toggle.icon = "material/brightness-7"
+toggle.name = "Use light mode"
+[project.plugins.search]
