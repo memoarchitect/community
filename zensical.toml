@@ -3,7 +3,7 @@ site_name = "MEMO Community"
 site_url = "https://memoarchitect.com/community/"
 repo_url = "https://github.com/memoarchitect/community"
 repo_name = "memoarchitect/community"
-extra_css = ["assets/brand.css"]
+extra_css = ["assets/memo-theme.css"]
 nav = [{"Home" = "index.md"},  {"Documentation" = "https://memoarchitect.com/memo/"}, {"Blog" = "https://memoarchitect.com/blog/"}, {"MEMO" = "https://memoarchitect.com/"}]
 [project.theme]
 logo = "assets/memo-brain.png"

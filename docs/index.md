@@ -16,7 +16,7 @@ title: MEMO Community
       <a class="memo-btn memo-btn--ghost" href="https://github.com/orgs/memoarchitect/repositories">Browse Repositories</a>
     </div>
   </div>
-  <div class="memo-hero__mark"><img src="assets/memo-brain.png" alt="MEMO logo"></div>
+  <div class="memo-hero__mark"><img src="assets/memo-brain.png" alt="MEMO logo" width="72" height="58"></div>
 </div>
 
 ## Join a conversation
