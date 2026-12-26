@@ -6,9 +6,9 @@ repo_name = "memoarchitect/community"
 extra_css = ["assets/brand.css"]
 nav = [{"Home" = "index.md"},  {"Documentation" = "https://memoarchitect.com/memo/"}, {"Blog" = "https://memoarchitect.com/blog/"}, {"MEMO" = "https://memoarchitect.com/"}]
 [project.theme]
-logo = "assets/logo.svg"
-favicon = "assets/logo.svg"
-features = ["navigation.tabs", "navigation.footer", "navigation.top", "content.code.copy", "content.code.annotate", "toc.follow"]
+logo = "assets/memo-brain.png"
+favicon = "assets/memo-brain.png"
+features = ["navigation.tabs", "navigation.tabs.sticky", "navigation.footer", "navigation.top", "content.code.copy", "content.code.annotate", "toc.follow"]
 [project.theme.font]
 text = "Nunito"
 code = "JetBrains Mono"
