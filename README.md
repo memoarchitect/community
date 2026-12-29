@@ -1,4 +1,4 @@
 # MEMO community
 Use [Discussions](https://github.com/memoarchitect/community/discussions) for engineering questions, cross-project proposals and blog conversations. Open actionable issues against the relevant product. Keep security details private.
 
-Use Python 3.12, run `python -m pip install -r requirements.txt` and `python -m zensical serve`. Check with `python -m zensical build --clean --strict` and `python scripts/check_docs.py site community`. See [administration and rollout](ADMIN.md).
+The community page is [memoarchitect.com/community.html](https://memoarchitect.com/community.html), in the [website repository](https://github.com/memoarchitect/memoarchitect.github.io). `public/index.html` redirects memoarchitect.com/community/ to it. See [administration and rollout](ADMIN.md).
