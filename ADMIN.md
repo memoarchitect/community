@@ -17,7 +17,7 @@ Repository Discussions are enabled on [memoarchitect/community](https://github.c
 | Show and Tell | Open-ended discussion | Adjust capitalization |
 | Community Polls | Polls | Rename Polls |
 
-Read the actual slugs after renaming. Change the query strings in `docs/index.md` and the matching filenames under `.github/DISCUSSION_TEMPLATE/` in the same PR if they differ. Verify that **Ask a question** opens a Q&A form and **Share an idea** opens an open-ended form. Preserve existing discussions. Use Issues for reproducible defects and agreed implementation work.
+Read the actual slugs after renaming. If they differ, change the links in `community.html` of the website repository and the matching filenames under `.github/DISCUSSION_TEMPLATE/`. Verify that **Ask a question** opens a Q&A form and **Share an idea** opens an open-ended form. Preserve existing discussions. Use Issues for reproducible defects and agreed implementation work.
 
 ## Connect the organization after approval
 
